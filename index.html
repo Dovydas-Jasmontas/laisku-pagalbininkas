@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klientų laiškai: atsakymas jau juodraštyje</title>
+<meta name="description" content="Trys programos mažoms įmonėms: perskaito kliento laišką, patikrina įmonės taisykles ir paruošia atsakymą.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Geologica;src:url(fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Geologica;src:url(fonts/geologica-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+:root{--ink:#10243e;--soft:#51657d;--line:#c9d5e0;--mist:#edf2f6;--mark:#ffe15a;--accent:#0b6e4f}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.0625rem/1.6 Geologica,system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+.top{background:var(--ink);color:#fff;padding:72px 0 84px}
+.top .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
+h1{font-size:clamp(2.1rem,4.3vw,3.4rem);line-height:1.1;font-weight:650;letter-spacing:-.02em;text-wrap:balance}
+.top p.lead{margin-top:22px;color:#c9d8e8;font-size:1.15rem;max-width:34ch}
+.mail{background:#fff;color:var(--ink);padding:22px 26px}
+.mail small{display:block;color:var(--soft);font-size:.875rem;margin-bottom:6px}
+.mail mark{background:var(--mark);color:inherit;padding:1px 2px}
+.mail.reply{border-left:6px solid var(--accent);margin:14px 0 0 36px;background:#f3faf7}
+.mail.reply b{color:var(--accent);font-weight:600}
+.demo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:52px;align-items:center;padding:64px 0;border-bottom:1px solid var(--line)}
+.demo video{width:100%;display:block;border:1px solid var(--line);background:var(--mist);aspect-ratio:16/10}
+h2{font-size:1.65rem;line-height:1.25;font-weight:620;letter-spacing:-.01em;text-wrap:balance}
+.demo p{margin:14px 0 24px;color:var(--soft);max-width:46ch}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:560;padding:12px 20px;border-radius:5px}
+.btn:hover{background:#085a40}
+a:focus-visible,video:focus-visible{outline:3px solid var(--mark);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.end{background:var(--mist);padding:52px 0 60px}
+.end .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.end h3{font-size:1.05rem;font-weight:620;margin-bottom:6px}.end p{color:var(--soft);font-size:1rem}
+@media(max-width:860px){.top{padding:44px 0 52px}.top .w,.demo,.end .w{grid-template-columns:minmax(0,1fr);gap:30px}.demo{padding:44px 0}.mail{padding:18px 20px}.mail.reply{margin-left:16px}.w{padding:0 20px}}
+</style></head>
+<body>
+<header class="top"><div class="w">
+<div><h1>Klientas parašo. Atsakymas jau juodraštyje.</h1>
+<p class="lead">Programa perskaito laišką, patikrina Jūsų įmonės taisykles ir paruošia atsakymą. Jūs jį peržiūrite ir išsiunčiate.</p></div>
+<div><div class="mail"><small>Klientas</small>Labai patiko butas Žvėryne, norėčiau apžiūrėti <mark>trečiadienį, geriausia po 16:30</mark>. Dar įdomu, <mark>kiek kainuoja šildymas žiemą?</mark></div>
+<div class="mail reply"><small>Paruoštas atsakymas</small>Butą galite apžiūrėti <b>sausio 13 d., trečiadienį, 17:00</b> arba <b>17:30</b>. Kiek šildymas kainuoja žiemą, patikslins kolega, ir mes Jums parašysime.</div></div>
+</div></header>
+<main class="w">
+<section class="demo"><video controls preload="none" playsinline poster="nt.jpg" src="nt.mp4" aria-label="Nekilnojamojo turto pavyzdžio vaizdo įrašas"></video>
+<div><h2>Nekilnojamojo turto agentūroms</h2><p>Randa skelbimą, apie kurį klausiama, pasiūlo laisvą apžiūros laiką iš brokerio kalendoriaus ir įrašo klientą į sąrašą.</p><a class="btn" href="nt.html">Atidaryti NT pavyzdį</a></div></section>
+<section class="demo"><video controls preload="none" playsinline poster="parduotuve.jpg" src="parduotuve.mp4" aria-label="Internetinės parduotuvės pavyzdžio vaizdo įrašas"></video>
+<div><h2>Internetinėms parduotuvėms</h2><p>Suranda užsakymą, patikrina grąžinimo taisykles ir likutį, paruošia atsakymą klientui ir grąžinimo ar keitimo įrašą.</p><a class="btn" href="parduotuve.html">Atidaryti parduotuvės pavyzdį</a></div></section>
+<section class="demo" style="border:0"><video controls preload="none" playsinline poster="baldai.jpg" src="baldai.mp4" aria-label="Baldų gamintojo pavyzdžio vaizdo įrašas"></video>
+<div><h2>Baldų gamintojams</h2><p>Paklausia trūkstamų matmenų, pagal įkainius apskaičiuoja kainą, nubraižo eskizą ir paruošia PDF sąmatą.</p><a class="btn" href="baldai.html">Atidaryti baldų pavyzdį</a></div></section>
+</main>
+<footer class="end"><div class="w">
+<div><h3>Išsiunčia tik žmogus</h3><p>Programa pati laiškų nesiunčia. Skundus ir neaiškius klausimus ji perduoda darbuotojui.</p></div>
+<div><h3>Skaičiai imami iš Jūsų duomenų</h3><p>Kainas, terminus ir laisvus laikus nustato įprasta programa, ne dirbtinis intelektas.</p></div>
+<div><h3>Čia viskas išgalvota</h3><p>Įmonės, klientai ir kainos sukurti pavyzdžiui. Atsakymai yra tikri, iš anksto įrašyti dirbtinio intelekto atsakymai.</p></div>
+</div></footer>
+</body></html>
