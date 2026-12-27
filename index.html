@@ -1,54 +1,21 @@
-<!DOCTYPE html>
-<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Klientų laiškai: atsakymas jau juodraštyje</title>
-<meta name="description" content="Trys programos mažoms įmonėms: perskaito kliento laišką, patikrina įmonės taisykles ir paruošia atsakymą.">
-<link rel="icon" href="data:,">
-<style>
-@font-face{font-family:Geologica;src:url(fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:Geologica;src:url(fonts/geologica-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
-:root{--ink:#10243e;--soft:#51657d;--line:#c9d5e0;--mist:#edf2f6;--mark:#ffe15a;--accent:#0b6e4f}
-*{box-sizing:border-box;margin:0}
-body{font:400 1.0625rem/1.6 Geologica,system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
-.w{max-width:1160px;margin:0 auto;padding:0 28px}
-.top{background:var(--ink);color:#fff;padding:72px 0 84px}
-.top .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
-h1{font-size:clamp(2.1rem,4.3vw,3.4rem);line-height:1.1;font-weight:650;letter-spacing:-.02em;text-wrap:balance}
-.top p.lead{margin-top:22px;color:#c9d8e8;font-size:1.15rem;max-width:34ch}
-.mail{background:#fff;color:var(--ink);padding:22px 26px}
-.mail small{display:block;color:var(--soft);font-size:.875rem;margin-bottom:6px}
-.mail mark{background:var(--mark);color:inherit;padding:1px 2px}
-.mail.reply{border-left:6px solid var(--accent);margin:14px 0 0 36px;background:#f3faf7}
-.mail.reply b{color:var(--accent);font-weight:600}
-.demo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:52px;align-items:center;padding:64px 0;border-bottom:1px solid var(--line)}
-.demo video{width:100%;display:block;border:1px solid var(--line);background:var(--mist);aspect-ratio:16/10}
-h2{font-size:1.65rem;line-height:1.25;font-weight:620;letter-spacing:-.01em;text-wrap:balance}
-.demo p{margin:14px 0 24px;color:var(--soft);max-width:46ch}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:560;padding:12px 20px;border-radius:5px}
-.btn:hover{background:#085a40}
-a:focus-visible,video:focus-visible{outline:3px solid var(--mark);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
-.end{background:var(--mist);padding:52px 0 60px}
-.end .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.end h3{font-size:1.05rem;font-weight:620;margin-bottom:6px}.end p{color:var(--soft);font-size:1rem}
-@media(max-width:860px){.top{padding:44px 0 52px}.top .w,.demo,.end .w{grid-template-columns:minmax(0,1fr);gap:30px}.demo{padding:44px 0}.mail{padding:18px 20px}.mail.reply{margin-left:16px}.w{padding:0 20px}}
-</style></head>
-<body>
-<header class="top"><div class="w">
-<div><h1>Klientas parašo. Atsakymas jau juodraštyje.</h1>
-<p class="lead">Programa perskaito laišką, patikrina Jūsų įmonės taisykles ir paruošia atsakymą. Jūs jį peržiūrite ir išsiunčiate.</p></div>
-<div><div class="mail"><small>Klientas</small>Labai patiko butas Žvėryne, norėčiau apžiūrėti <mark>trečiadienį, geriausia po 16:30</mark>. Dar įdomu, <mark>kiek kainuoja šildymas žiemą?</mark></div>
-<div class="mail reply"><small>Paruoštas atsakymas</small>Butą galite apžiūrėti <b>sausio 13 d., trečiadienį, 17:00</b> arba <b>17:30</b>. Kiek šildymas kainuoja žiemą, patikslins kolega, ir mes Jums parašysime.</div></div>
-</div></header>
-<main class="w">
-<section class="demo"><video controls preload="none" playsinline poster="nt.jpg" src="nt.mp4" aria-label="Nekilnojamojo turto pavyzdžio vaizdo įrašas"></video>
-<div><h2>Nekilnojamojo turto agentūroms</h2><p>Randa skelbimą, apie kurį klausiama, pasiūlo laisvą apžiūros laiką iš brokerio kalendoriaus ir įrašo klientą į sąrašą.</p><a class="btn" href="nt.html">Atidaryti NT pavyzdį</a></div></section>
-<section class="demo"><video controls preload="none" playsinline poster="parduotuve.jpg" src="parduotuve.mp4" aria-label="Internetinės parduotuvės pavyzdžio vaizdo įrašas"></video>
-<div><h2>Internetinėms parduotuvėms</h2><p>Suranda užsakymą, patikrina grąžinimo taisykles ir likutį, paruošia atsakymą klientui ir grąžinimo ar keitimo įrašą.</p><a class="btn" href="parduotuve.html">Atidaryti parduotuvės pavyzdį</a></div></section>
-<section class="demo" style="border:0"><video controls preload="none" playsinline poster="baldai.jpg" src="baldai.mp4" aria-label="Baldų gamintojo pavyzdžio vaizdo įrašas"></video>
-<div><h2>Baldų gamintojams</h2><p>Paklausia trūkstamų matmenų, pagal įkainius apskaičiuoja kainą, nubraižo eskizą ir paruošia PDF sąmatą.</p><a class="btn" href="baldai.html">Atidaryti baldų pavyzdį</a></div></section>
-</main>
-<footer class="end"><div class="w">
-<div><h3>Išsiunčia tik žmogus</h3><p>Programa pati laiškų nesiunčia. Skundus ir neaiškius klausimus ji perduoda darbuotojui.</p></div>
-<div><h3>Skaičiai imami iš Jūsų duomenų</h3><p>Kainas, terminus ir laisvus laikus nustato įprasta programa, ne dirbtinis intelektas.</p></div>
-<div><h3>Čia viskas išgalvota</h3><p>Įmonės, klientai ir kainos sukurti pavyzdžiui. Atsakymai yra tikri, iš anksto įrašyti dirbtinio intelekto atsakymai. Į pradinį diegimą neįeina sąmatų ir eskizų rengimas, prekių likučių patikra, grąžinimų ir keitimų sąrašas, užklausų vertinimas balais ir klientų sąrašas.</p></div>
-</div></footer>
+<!doctype html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kliento laiškas ir paruoštas atsakymas · Laiškų pagalbininkas</title>
+<meta name="description" content="Per 18 sekundžių pamatykite, kaip parengiamas atsakymas parduotuvei, brokeriui ar baldų gamintojui."><meta name="theme-color" content="#f8f8f3">
+<meta property="og:title" content="Kliento laiškas ir paruoštas atsakymas"><meta property="og:description" content="Per 18 sekundžių pamatykite, kaip parengiamas atsakymas parduotuvei, brokeriui ar baldų gamintojui.">
+<meta property="og:image" content="https://dovydas-jasmontas.github.io/laisku-pagalbininkas/parduotuve-kortele.png"><meta property="og:locale" content="lt_LT">
+<link rel="canonical" href="https://dovydas-jasmontas.github.io/laisku-pagalbininkas/index.html"><link rel="icon" href="zenklas.svg" type="image/svg+xml">
+<link rel="stylesheet" href="pavyzdziai.css"></head><body class="home">
+<a class="skip" href="#turinys">Pereiti prie turinio</a>
+<header><div class="wrap bar"><a href="index.html" class="brand"><svg width="37" height="32" viewBox="0 0 74 64" aria-hidden="true"><rect x="1" y="6" width="62" height="48" rx="11" fill="currentColor"/><path d="M9 16 32 34 55 16" fill="none" stroke="#fff" stroke-width="4"/><circle cx="56" cy="45" r="16" stroke="#f8f8f3" stroke-width="3" fill="#116748"/><path d="m49 45 5 5 9-10" fill="none" stroke="white" stroke-width="3"/></svg>Laiškų pagalbininkas</a><nav aria-label="Pavyzdžiai"><a href="dydis.html">El. parduotuvė</a><a href="apziura.html">NT agentūra</a><a href="samata.html">Baldų gamyba</a></nav></div></header>
+<main id="turinys" class="wrap"><div class="intro"><div class="tag">Trys dirbtinio intelekto pavyzdžiai</div>
+<h1>Klientas klausia.<br><em>Jūs gaunate juodraštį.</em></h1>
+<p>DI perskaito laišką. Programa patikrina įmonės duomenis ir paruošia atsakymą. Peržiūrite ir siunčiate jūs.</p></div><div class="choices"><a href="dydis.html" class="option shop" aria-label="El. parduotuvė. Ar turite 40 dydį? Žiūrėti 18 sekundžių pavyzdį">
+<div class="art"><img src="parduotuve-kortele.png" width="900" height="442" alt=""><span><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2Q4 0 6 1L18 9Q20 10 18 11L6 19Q4 20 4 18Z"/></svg> 18 s</span></div>
+<div class="caption"><div class="tag">El. parduotuvė</div><h2>Ar turite 40 dydį?</h2><p>Viename juodraštyje matote užsakymą, likutį ir ko dar reikia paklausti.</p><b>Žiūrėti pavyzdį <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg></b></div></a><a href="apziura.html" class="option agency" aria-label="NT agentūra. Kada galiu apžiūrėti? Žiūrėti 18 sekundžių pavyzdį">
+<div class="art"><img src="nt-kortele.png" width="900" height="442" alt=""><span><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2Q4 0 6 1L18 9Q20 10 18 11L6 19Q4 20 4 18Z"/></svg> 18 s</span></div>
+<div class="caption"><div class="tag">NT agentūra</div><h2>Kada galiu apžiūrėti?</h2><p>Klientas gauna du galimus laikus. Brokeris mato, dėl kurio buto rašyta.</p><b>Žiūrėti pavyzdį <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg></b></div></a><a href="samata.html" class="option furniture" aria-label="Baldų gamyba. Kiek kainuotų spinta? Žiūrėti 18 sekundžių pavyzdį">
+<div class="art"><img src="baldai-kortele.png" width="900" height="442" alt=""><span><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2Q4 0 6 1L18 9Q20 10 18 11L6 19Q4 20 4 18Z"/></svg> 18 s</span></div>
+<div class="caption"><div class="tag">Baldų gamyba</div><h2>Kiek kainuotų spinta?</h2><p>Iš matmenų ir įkainių gaunate kainos ribas, eskizą ir PDF sąmatą.</p><b>Žiūrėti pavyzdį <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg></b></div></a></div><section class="away"><h2>O jei trūksta duomenų?</h2><p>Programa paruošia klausimą klientui arba užduotį darbuotojui. Laiškų pati nesiunčia, pinigų negrąžina ir susitikimų netvirtina.</p></section></main>
+<footer><div class="wrap foot"><span>Visi įmonių, klientų ir užsakymų duomenys išgalvoti.</span><a href="index.html">Visi pavyzdžiai <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg></a></div></footer>
 </body></html>
